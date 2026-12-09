@@ -258,8 +258,8 @@ $ConstructFormAndElements = {
 $scSplit.Panel1.Controls.Add($lvList1)
 $scSplit.Panel2.Controls.Add($lvList2)
 # lists
-$lvList1.Columns.AddRange(($chCol_1, $chCol_2, $chCol_3))
-$lvList2.Columns.AddRange(($chCol_4, $chCol_5, $chCol_6, $chCol_7))
+$lvList1.Columns.AddRange([ColumnHeader[]]($chCol_1, $chCol_2, $chCol_3))
+$lvList2.Columns.AddRange([ColumnHeader[]]($chCol_4, $chCol_5, $chCol_6, $chCol_7))
 $chCol_1.Text = $chCol_6.Text = 'Name'
 $chCol_2.Text = 'Sealed'
 $chCol_3.Text = 'Linked'
